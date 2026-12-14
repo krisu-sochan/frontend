@@ -1,0 +1,82 @@
+$card-background: #ffffff;
+$text-color: #222222;
+$border-radius: 15px;
+
+.card {
+    background-color: $card-background;
+    color: $text-color;
+    border: 1px solid #ddd;
+    border-radius: $border-radius;
+    padding: 20px;
+    text-align: center;
+    width: 220px;
+    box-shadow: 0 4px 8px #00000020;
+    transition: transform 0.2s;
+
+    &:hover {
+        transform: translateY(-5px);
+    }
+
+    .image {
+        width: 140px;
+        height: 140px;
+    }
+
+    .name {
+        font-size: 22px;
+        margin-bottom: 15px;
+    }
+
+    .types {
+        display: flex;
+        justify-content: center;
+        gap: 8px;
+    }
+}
+
+.type {
+    padding: 5px 12px;
+    border-radius: 10px;
+    color: white;
+    font-size: 14px;
+
+    &.Grass {
+        background-color: #4caf50;
+    }
+
+    &.Poison {
+        background-color: #9c27b0;
+    }
+
+    &.Fire {
+        background-color: #f44336;
+    }
+
+    &.Water {
+        background-color: #2196f3;
+    }
+
+    &.Electric {
+        background-color: #eab308;
+        color: black;
+    }
+
+    &.Normal {
+        background-color: #757575;
+    }
+
+    &.Fairy {
+        background-color: #e91e63;
+    }
+
+    &.Ghost {
+        background-color: #673ab7;
+    }
+}
+
+.cardLink {
+    display: block;
+    text-decoration: none;
+    color: inherit;
+    cursor: pointer;
+}
